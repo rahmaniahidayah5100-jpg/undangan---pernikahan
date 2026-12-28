@@ -22,3 +22,13 @@ fetch("https://docs.google.com/spreadsheets/d/1UTYsyAW5FCS-oFbK76RcadRvZ3AYKaP2j
 <button onclick="navigator.clipboard.writeText('1700018353601');this.innerText='✅ Tersalin'" style="margin-top:18px;padding:12px 26px;background:#b08d57;color:white;border:none;border-radius:30px;font-weight:bold;cursor:pointer;">📋 Salin Nomor Rekening</button>
 </div>
 </section>
+<audio id="musik" src="musik.mp4" loop></audio>
+<button id="btnMusik" onclick="putarMusik()" style="position:fixed;bottom:20px;right:20px;z-index:9999;width:55px;height:55px;border-radius:50%;border:none;background:#8b6f47;color:white;font-size:24px;box-shadow:0 4px 10px rgba(0,0,0,0.3);cursor:pointer;">▶️</button>
+<script>
+function putarMusik(){
+  var m=document.getElementById('musik');
+  var b=document.getElementById('btnMusik');
+  if(m.paused){ m.play(); b.innerHTML='⏸️'; }
+  else{ m.pause(); b.innerHTML='▶️'; }
+}
+</script>
