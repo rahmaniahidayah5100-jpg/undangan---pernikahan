@@ -32,3 +32,13 @@ function putarMusik(){
   else{ m.pause(); b.innerHTML='▶️'; }
 }
 </script>
+<script>
+document.addEventListener('click', function(e){
+  if(e.target.innerText && e.target.innerText.toLowerCase().includes('buka undangan')){
+    var m=document.getElementById('musik');
+    var b=document.getElementById('btnMusik');
+    m.play();
+    b.innerHTML='⏸️';
+  }
+});
+</script>
