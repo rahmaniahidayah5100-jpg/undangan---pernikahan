@@ -12,3 +12,13 @@ const photos=["data:image/jpeg;base64,UklGRmYOAgBXRUJQVlA4WAoAAAAgAAAA/QMA/wUASU
 <script>
 fetch("https://docs.google.com/spreadsheets/d/1UTYsyAW5FCS-oFbK76RcadRvZ3AYKaP2jwjNQXM19SQ/gviz/tq?tqx=out:json").then(r=>r.text()).then(t=>{const d=JSON.parse(t.substring(47).slice(0,-2));const rows=d.table.rows.reverse();document.getElementById("daftar-ucapan").innerHTML=rows.length?rows.map(r=>`<div style="background:#fff8ee;border-radius:12px;padding:14px;margin-bottom:12px;"><b>${r.c[1]?.v||"Tamu"}</b><p style="margin:6px 0 0;">${r.c[2]?.v||""}</p></div>`).join(""):"<p style='text-align:center;'>Belum ada ucapan, jadilah yang pertama 💌</p>";}).catch(()=>{document.getElementById("daftar-ucapan").innerHTML="<p style='text-align:center;'>Ucapan belum bisa dimuat</p>";});
 </script>
+<section style="text-align:center;padding:40px 20px;max-width:600px;margin:auto;font-family:sans-serif;">
+<h2>Tanda Kasih</h2>
+<p>Doa restu Bapak/Ibu adalah hadiah terindah. Namun apabila berkenan memberikan tanda kasih, dapat melalui:</p>
+<div style="background:#fff8ee;border-radius:16px;padding:24px;margin-top:20px;">
+<p style="font-size:20px;font-weight:bold;margin:0;">Bank Mandiri</p>
+<p id="no-rek" style="font-size:24px;letter-spacing:2px;margin:12px 0;">1700018353601</p>
+<p style="margin:0;">a.n. CICI DARA AYU</p>
+<button onclick="navigator.clipboard.writeText('1700018353601');this.innerText='✅ Tersalin'" style="margin-top:18px;padding:12px 26px;background:#b08d57;color:white;border:none;border-radius:30px;font-weight:bold;cursor:pointer;">📋 Salin Nomor Rekening</button>
+</div>
+</section>
